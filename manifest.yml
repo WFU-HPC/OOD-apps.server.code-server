@@ -1,0 +1,22 @@
+---
+name: Code
+category: Interactive Apps
+subcategory: "00. Programming and IDEs"
+role: batch_connect
+description: |
+  This app will launch [Code Server] on the [DEAC cluster].
+
+  [Code Server]: https://coder.com/
+  [DEAC cluster]: https://is.wfu.edu/high-performance-computing/
+metadata:
+  field_of_science:
+    - "statistics"
+    - "computer science"
+    - "physics"
+  class_sta379: "STA379"
+  class_phy262: "PHY262"
+  class_phy266: "PHY266"
+  class_csc191: "CSC191"
+  profile_msba: "Integrated Development Environments (IDEs)"
+tile:
+  sub_caption: ""
