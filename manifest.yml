@@ -18,5 +18,8 @@ metadata:
   class_phy266: "PHY266"
   class_csc191: "CSC191"
   profile_msba: "Integrated Development Environments (IDEs)"
+  profile_tipsandtricks: "1. Clients"
+  profile_sta279: "Student Apps"
+  profile_csc331: "Student Apps"
 tile:
   sub_caption: ""

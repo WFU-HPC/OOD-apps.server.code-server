@@ -1,7 +1,7 @@
 # Code Server App for Open OnDemand (OOD)
 
-Wake Forest University (WFU) HPC Team
-Primary Contact: Sean Anderson (anderss@wfu.edu)
+Wake Forest University (WFU) HPC Team<br>
+Primary Contact: Sean Anderson (anderss@wfu.edu)<br>
 
 Developed for DEAC OnDemand, the OOD deployment on the DEAC Cluster which is a part of the [WFU HPC Facility](https://hpc.wfu.edu). 
 
@@ -18,9 +18,9 @@ Developed for DEAC OnDemand, the OOD deployment on the DEAC Cluster which is a p
 
 ```sh
 # convenient environment variables
-export VERSION=4.92.2
-export TARGET="/home/anderss/hopt/code-server/${VERSION}"
-export MODULE="/home/anderss/hopt/modulefiles/code-server/${VERSION}"
+export VERSION=4.103.2
+export TARGET="/deac/opt/rocky9-noarch/code-server/${VERSION}"
+export MODULE="/deac/opt/modulefiles/rocky9-noarch/utils/code-server/${VERSION}"
 
 # prepare directories
 mkdir -p /tmp/code
@@ -31,6 +31,8 @@ curl -fL https://github.com/coder/code-server/releases/download/v${VERSION}/code
 
 # install
 mv /tmp/code/code-server-${VERSION}-linux-amd64 $TARGET
+cd ${TARGET}/lib/vscode/bin/remote-cli
+ln -sf code-server code
 
 # clean temp files
 rm -rf /tmp/code
